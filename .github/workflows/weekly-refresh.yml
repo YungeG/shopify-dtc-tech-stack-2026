@@ -1,0 +1,36 @@
+name: Refresh Shopify DTC Benchmark Dataset
+
+on:
+  schedule:
+    - cron: "15 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Refresh benchmark JSON, CSV, and README
+        run: node scripts/update-benchmark.mjs
+
+      - name: Commit updated dataset if changed
+        run: |
+          if git diff --quiet; then
+            echo "No dataset changes."
+            exit 0
+          fi
+          git config user.name "dtclens-bot"
+          git config user.email "bot@dtclens.com"
+          git add data/benchmark.json data/shopify-brands-sample.csv README.md
+          git commit -m "chore: weekly refresh Shopify DTC benchmark snapshot"
+          git push

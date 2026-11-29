@@ -1,0 +1,251 @@
+{
+  "source": "https://dtclens.com",
+  "generatedAt": "2026-11-29T12:44:13.010Z",
+  "totalBrands": 104,
+  "sourceUpdatedAt": "2026-11-29T10:29:26.708Z",
+  "categories": [
+    {
+      "category": "Apparel & Fashion",
+      "count": 30,
+      "medianPrice": 87.5
+    },
+    {
+      "category": "Beauty & Personal Care",
+      "count": 30,
+      "medianPrice": 26.5
+    },
+    {
+      "category": "Food & Beverage",
+      "count": 10,
+      "medianPrice": 33.48
+    },
+    {
+      "category": "Health & Wellness",
+      "count": 9,
+      "medianPrice": 36.5
+    },
+    {
+      "category": "Home & Living",
+      "count": 8,
+      "medianPrice": 43.75
+    },
+    {
+      "category": "Pets",
+      "count": 7,
+      "medianPrice": 29.99
+    },
+    {
+      "category": "Outdoor & Fitness",
+      "count": 7,
+      "medianPrice": 35.97
+    },
+    {
+      "category": "Tech & Accessories",
+      "count": 3,
+      "medianPrice": 99
+    }
+  ],
+  "topThemes": [
+    {
+      "themeName": "Custom / Headless",
+      "count": 11,
+      "sharePct": 10.6
+    },
+    {
+      "themeName": "BFCM 2026",
+      "count": 2,
+      "sharePct": 1.9
+    },
+    {
+      "themeName": "jenny-bird-us-prestige/main",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "RC PRODUCTION THEME- [BFCM GA 11/15 7:30 PM]",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "[RC] Studs L&F4 Site v1.0.0",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "11/25 Go Live - Black Friday - Turkey 5",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "barkco-shopify-theme/production",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "Black Friday Launch",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "Production Trois-Github",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "liquid/blackfriday2026",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "BFCM 11/29/26 | 3RC THEME 11/23/2026 | VAAN",
+      "count": 1,
+      "sharePct": 1
+    },
+    {
+      "themeName": "Black Friday 2026",
+      "count": 1,
+      "sharePct": 1
+    }
+  ],
+  "topApps": [
+    {
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "count": 86,
+      "sharePct": 82.7
+    },
+    {
+      "id": "triple-whale",
+      "name": "Triple Whale",
+      "count": 45,
+      "sharePct": 43.3
+    },
+    {
+      "id": "gorgias",
+      "name": "Gorgias Helpdesk",
+      "count": 44,
+      "sharePct": 42.3
+    },
+    {
+      "id": "attentive",
+      "name": "Attentive SMS",
+      "count": 43,
+      "sharePct": 41.3
+    },
+    {
+      "id": "okendo",
+      "name": "Okendo",
+      "count": 41,
+      "sharePct": 39.4
+    },
+    {
+      "id": "rebuy",
+      "name": "Rebuy Personalization",
+      "count": 39,
+      "sharePct": 37.5
+    },
+    {
+      "id": "elevar",
+      "name": "Elevar Tracking",
+      "count": 33,
+      "sharePct": 31.7
+    },
+    {
+      "id": "clarity",
+      "name": "Microsoft Clarity",
+      "count": 32,
+      "sharePct": 30.8
+    },
+    {
+      "id": "yotpo",
+      "name": "Yotpo",
+      "count": 29,
+      "sharePct": 27.9
+    },
+    {
+      "id": "hotjar",
+      "name": "Hotjar",
+      "count": 10,
+      "sharePct": 9.6
+    },
+    {
+      "id": "shogun",
+      "name": "Shogun Page Builder",
+      "count": 10,
+      "sharePct": 9.6
+    },
+    {
+      "id": "postscript",
+      "name": "Postscript SMS",
+      "count": 9,
+      "sharePct": 8.7
+    },
+    {
+      "id": "skio",
+      "name": "Skio Subscriptions",
+      "count": 9,
+      "sharePct": 8.7
+    },
+    {
+      "id": "judgeme",
+      "name": "Judge.me Reviews",
+      "count": 7,
+      "sharePct": 6.7
+    },
+    {
+      "id": "recharge",
+      "name": "Recharge Subscriptions",
+      "count": 7,
+      "sharePct": 6.7
+    }
+  ],
+  "topPixels": [
+    {
+      "id": "google-gtag",
+      "name": "Google Ads / GA4 Tag",
+      "count": 82,
+      "sharePct": 78.8
+    },
+    {
+      "id": "pinterest-tag",
+      "name": "Pinterest Tag",
+      "count": 65,
+      "sharePct": 62.5
+    },
+    {
+      "id": "tiktok-pixel",
+      "name": "TikTok Pixel",
+      "count": 61,
+      "sharePct": 58.7
+    },
+    {
+      "id": "meta-pixel",
+      "name": "Meta (Facebook) Pixel",
+      "count": 54,
+      "sharePct": 51.9
+    },
+    {
+      "id": "applovin-axon",
+      "name": "AppLovin Axon Pixel",
+      "count": 21,
+      "sharePct": 20.2
+    },
+    {
+      "id": "snap-pixel",
+      "name": "Snapchat Pixel",
+      "count": 20,
+      "sharePct": 19.2
+    },
+    {
+      "id": "reddit-pixel",
+      "name": "Reddit Pixel",
+      "count": 2,
+      "sharePct": 1.9
+    }
+  ],
+  "adpulseDiscoverSummary": {
+    "boardsCount": 1,
+    "adsCount": 6,
+    "brandsCount": 6
+  }
+}

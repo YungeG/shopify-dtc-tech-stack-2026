@@ -1,0 +1,10 @@
+{
+  "name": "shopify-dtc-tech-stack-2026",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Weekly updated dataset & benchmarks of verified Shopify DTC brand tech stacks, apps, ad pixels, themes, and pricing tiers.",
+  "scripts": {
+    "refresh": "node scripts/update-benchmark.mjs"
+  }
+}
