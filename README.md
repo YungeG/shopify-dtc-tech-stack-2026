@@ -2,7 +2,7 @@
 
 Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, installed Shopify apps, paid acquisition pixels, theme architecture, and pricing tiers — powered by live storefront inspections from **[ShopLens](https://dtclens.com/stats/shopify-dtc-benchmark)**.
 
-> Last refreshed: `2026-11-29T12:44:13.010Z` · Verified Shopify stores indexed: **104** · Curated Meta Ad Creatives: **6**
+> Last refreshed: `2026-11-29T12:47:36.283Z` · Verified Shopify stores indexed: **104** · Curated Meta Ad Creatives: **6**
 
 ---
 
