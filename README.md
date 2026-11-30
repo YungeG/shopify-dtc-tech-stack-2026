@@ -1,15 +1,15 @@
-# Shopify DTC Tech Stack Benchmark 2026 (104 Verified Brands)
+# Shopify DTC Tech Stack Benchmark 2026 (116 Verified Brands)
 
 Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, installed Shopify apps, paid acquisition pixels, theme architecture, and pricing tiers — powered by live storefront inspections from **[ShopLens](https://dtclens.com/stats/shopify-dtc-benchmark)**.
 
-> Last refreshed: `2026-11-29T12:47:36.283Z` · Verified Shopify stores indexed: **104** · Curated Meta Ad Creatives: **6**
+> Last refreshed: `2026-11-30T01:41:21.067Z` · Verified Shopify stores indexed: **116** · Curated Meta Ad Creatives: **6**
 
 ---
 
 ## Files in This Dataset
 
 - [`data/benchmark.json`](./data/benchmark.json) — Aggregated category pricing, theme share, top app adoption, and ad pixel penetration.
-- [`data/shopify-brands-sample.csv`](./data/shopify-brands-sample.csv) — Store-level CSV breakdown of 104 verified Shopify DTC merchants.
+- [`data/shopify-brands-sample.csv`](./data/shopify-brands-sample.csv) — Store-level CSV breakdown of 116 verified Shopify DTC merchants.
 
 ---
 
@@ -17,12 +17,12 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 
 | Category | Indexed Brands | Median Price |
 | :--- | :---: | :---: |
-| Apparel & Fashion | 30 | $87.50 |
-| Beauty & Personal Care | 30 | $26.50 |
-| Food & Beverage | 10 | $33.48 |
-| Health & Wellness | 9 | $36.50 |
-| Home & Living | 8 | $43.75 |
-| Pets | 7 | $29.99 |
+| Beauty & Personal Care | 34 | $27.00 |
+| Apparel & Fashion | 31 | $79.00 |
+| Food & Beverage | 12 | $33.48 |
+| Health & Wellness | 11 | $36.50 |
+| Home & Living | 10 | $64.50 |
+| Pets | 8 | $33.24 |
 | Outdoor & Fitness | 7 | $35.97 |
 | Tech & Accessories | 3 | $99.00 |
 
@@ -32,21 +32,21 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 
 | App | Stores | Adoption Rate |
 | :--- | :---: | :---: |
-| Klaviyo (`klaviyo`) | 86 | 82.7% |
-| Triple Whale (`triple-whale`) | 45 | 43.3% |
-| Gorgias Helpdesk (`gorgias`) | 44 | 42.3% |
-| Attentive SMS (`attentive`) | 43 | 41.3% |
-| Okendo (`okendo`) | 41 | 39.4% |
-| Rebuy Personalization (`rebuy`) | 39 | 37.5% |
-| Elevar Tracking (`elevar`) | 33 | 31.7% |
-| Microsoft Clarity (`clarity`) | 32 | 30.8% |
-| Yotpo (`yotpo`) | 29 | 27.9% |
-| Hotjar (`hotjar`) | 10 | 9.6% |
-| Shogun Page Builder (`shogun`) | 10 | 9.6% |
-| Postscript SMS (`postscript`) | 9 | 8.7% |
-| Skio Subscriptions (`skio`) | 9 | 8.7% |
-| Judge.me Reviews (`judgeme`) | 7 | 6.7% |
-| Recharge Subscriptions (`recharge`) | 7 | 6.7% |
+| Klaviyo (`klaviyo`) | 97 | 83.6% |
+| Triple Whale (`triple-whale`) | 52 | 44.8% |
+| Gorgias Helpdesk (`gorgias`) | 48 | 41.4% |
+| Okendo (`okendo`) | 46 | 39.7% |
+| Rebuy Personalization (`rebuy`) | 45 | 38.8% |
+| Attentive SMS (`attentive`) | 44 | 37.9% |
+| Microsoft Clarity (`clarity`) | 36 | 31% |
+| Elevar Tracking (`elevar`) | 35 | 30.2% |
+| Yotpo (`yotpo`) | 30 | 25.9% |
+| Postscript SMS (`postscript`) | 11 | 9.5% |
+| Hotjar (`hotjar`) | 10 | 8.6% |
+| Shogun Page Builder (`shogun`) | 10 | 8.6% |
+| Skio Subscriptions (`skio`) | 9 | 7.8% |
+| Judge.me Reviews (`judgeme`) | 7 | 6% |
+| Recharge Subscriptions (`recharge`) | 7 | 6% |
 
 ---
 
@@ -54,13 +54,13 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 
 | Pixel | Stores | Adoption Rate |
 | :--- | :---: | :---: |
-| Google Ads / GA4 Tag (`google-gtag`) | 82 | 78.8% |
-| Pinterest Tag (`pinterest-tag`) | 65 | 62.5% |
-| TikTok Pixel (`tiktok-pixel`) | 61 | 58.7% |
-| Meta (Facebook) Pixel (`meta-pixel`) | 54 | 51.9% |
-| AppLovin Axon Pixel (`applovin-axon`) | 21 | 20.2% |
-| Snapchat Pixel (`snap-pixel`) | 20 | 19.2% |
-| Reddit Pixel (`reddit-pixel`) | 2 | 1.9% |
+| Google Ads / GA4 Tag (`google-gtag`) | 90 | 77.6% |
+| Pinterest Tag (`pinterest-tag`) | 73 | 62.9% |
+| TikTok Pixel (`tiktok-pixel`) | 70 | 60.3% |
+| Meta (Facebook) Pixel (`meta-pixel`) | 63 | 54.3% |
+| AppLovin Axon Pixel (`applovin-axon`) | 23 | 19.8% |
+| Snapchat Pixel (`snap-pixel`) | 20 | 17.2% |
+| Reddit Pixel (`reddit-pixel`) | 3 | 2.6% |
 
 ---
 
@@ -68,6 +68,10 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 
 | Domain | Category | Theme | Median Price | Detected Stack |
 | :--- | :--- | :--- | :---: | :--- |
+| [maryruthorganics.com](https://dtclens.com/brand/maryruthorganics.com) | Health & Wellness | Duplicate main-mro-2025/mro-2025/production - LF | $24.95 | 9 apps · 1 pixels |
+| [misen.com](https://dtclens.com/brand/misen.com) | Home & Living | Misen v1.6.5 - Black Friday Homepage Hero | $124.00 | 6 apps · 2 pixels |
+| [kotn.com](https://dtclens.com/brand/kotn.com) | Apparel & Fashion | commerce-ui/kotn | $78.00 | 3 apps · 4 pixels |
+| [thefoggydog.com](https://dtclens.com/brand/thefoggydog.com) | Pets | theme/version/v2.18.0-11-25 | $36.50 | 4 apps · 3 pixels |
 | [jenny-bird.com](https://dtclens.com/brand/jenny-bird.com) | Apparel & Fashion | jenny-bird-us-prestige/main | $104.00 | 8 apps · 4 pixels |
 | [ringconcierge.com](https://dtclens.com/brand/ringconcierge.com) | Apparel & Fashion | RC PRODUCTION THEME- [BFCM GA 11/15 7:30 PM] | $4897.50 | 6 apps · 4 pixels |
 | [studs.com](https://dtclens.com/brand/studs.com) | Apparel & Fashion | [RC] Studs L&F4 Site v1.0.0 | $68.00 | 4 apps · 3 pixels |
@@ -89,10 +93,6 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 | [trueclassictees.com](https://dtclens.com/brand/trueclassictees.com) | Apparel & Fashion | true-classic/main | $69.99 | 8 apps · 3 pixels |
 | [colourpop.com](https://dtclens.com/brand/colourpop.com) | Beauty & Personal Care | Colourpop/Main | $14.00 | 6 apps · 6 pixels |
 | [cutsclothing.com](https://dtclens.com/brand/cutsclothing.com) | Apparel & Fashion | Custom | $58.00 | 1 apps · 1 pixels |
-| [puravidabracelets.com](https://dtclens.com/brand/puravidabracelets.com) | Apparel & Fashion | Production | $6.00 | 5 apps · 1 pixels |
-| [untuckit.com](https://dtclens.com/brand/untuckit.com) | Apparel & Fashion | UTK \| BF 11.25.26 | $106.50 | 4 apps · 3 pixels |
-| [allbirds.com](https://dtclens.com/brand/allbirds.com) | Apparel & Fashion | [DNAM Theme July 2026] | $69.00 | 5 apps · 2 pixels |
-| [mvmt.com](https://dtclens.com/brand/mvmt.com) | Apparel & Fashion | MOVADO - MVMT PROD [11-16-26] | $76.50 | 2 apps · 1 pixels |
 
 ---
 

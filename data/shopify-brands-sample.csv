@@ -1,4 +1,8 @@
 store_domain,store_title,category,theme_name,currency,price_min,price_median,price_max,total_products,discounted_products,apps_count,pixels_count,app_ids,pixel_ids,outreach_score,updated_at
+maryruthorganics.com,MaryRuth's,Health & Wellness,Duplicate main-mro-2025/mro-2025/production - LF,USD,0,24.95,234.15,250,23,9,1,elevar|judgeme|klaviyo|okendo|postscript|rebuy|recharge|triple-whale|zipify,applovin-axon,30,2026-11-30T01:38:56.628Z
+misen.com,Misen,Home & Living,Misen v1.6.5 - Black Friday Homepage Hero,USD,4,124,7064,250,35,6,2,attentive|elevar|klaviyo|okendo|rebuy|triple-whale,meta-pixel|tiktok-pixel,58,2026-11-30T01:38:17.770Z
+kotn.com,Kotn,Apparel & Fashion,commerce-ui/kotn,USD,12,78,275,250,57,3,4,clarity|klaviyo|triple-whale,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,73,2026-11-30T01:38:00.297Z
+thefoggydog.com,The Foggy Dog,Pets,theme/version/v2.18.0-11-25,USD,9,36.5,224,250,107,4,3,klaviyo|okendo|rebuy|triple-whale,google-gtag|meta-pixel|pinterest-tag,68,2026-11-30T01:37:59.550Z
 jenny-bird.com,JENNY BIRD US,Apparel & Fashion,jenny-bird-us-prestige/main,USD,0,104,1895,250,200,8,4,ali-reviews|appstle|gorgias|hotjar|klaviyo|okendo|pagefly|postscript,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,60,2026-11-29T10:28:32.109Z
 ringconcierge.com,Ring Concierge,Apparel & Fashion,RC PRODUCTION THEME- [BFCM GA 11/15 7:30 PM],USD,997.5,4897.5,132168,250,5,6,4,attentive|gorgias|klaviyo|lucky-orange|triple-whale|yotpo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,58,2026-11-29T10:28:24.981Z
 studs.com,Studs,Apparel & Fashion,[RC] Studs L&F4 Site v1.0.0,USD,3,68,498,250,106,4,3,clarity|klaviyo|shopify-inbox|zendesk,google-gtag|meta-pixel|pinterest-tag,83,2026-11-29T10:28:24.757Z
@@ -29,7 +33,6 @@ hydrojug.com,HydroJug,Outdoor & Fitness,,USD,1.99,34.99,374.99,250,1,1,0,elevar,
 parachutehome.com,Parachute Home,Home & Living,coverlet/2026-bfcm,USD,3,139.5,918,250,33,7,1,attentive|clarity|elevar|gorgias|klaviyo|rebuy|triple-whale,pinterest-tag,53,2026-11-27T23:56:43.678Z
 bando.com,ban.do,Home & Living,Black Friday Sale - 11.27.26,USD,8,31.6,168,250,39,3,4,klaviyo|triple-whale|yotpo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-27T23:56:43.226Z
 homesick.com,Homesick,Home & Living,Sleek,USD,1.4,20.96,38.47,250,245,2,2,klaviyo|loox,google-gtag|pinterest-tag,60,2026-11-27T23:56:37.917Z
-maryruthorganics.com,MaryRuth's,Health & Wellness,Duplicate main-mro-2025/mro-2025/production - LF,USD,0,24.95,234.15,250,23,9,1,elevar|judgeme|klaviyo|okendo|postscript|rebuy|recharge|triple-whale|zipify,applovin-axon,30,2026-11-27T23:56:23.846Z
 gorjana.com,gorjana,Apparel & Fashion,[RELEASE] 5.9.0 | Updated 2,USD,8,70,5990,249,0,4,1,attentive|elevar|klaviyo|okendo,pinterest-tag,38,2026-11-29T10:28:17.620Z
 larroude.com,Larroude,Apparel & Fashion,US swatch hotfix 2026-09-28,USD,40,113,750,249,143,7,5,attentive|clarity|gorgias|klaviyo|okendo|triple-whale|vitals,google-gtag|meta-pixel|pinterest-tag|snap-pixel|tiktok-pixel,68,2026-11-29T10:20:40.160Z
 westman-atelier.com,Westman Atelier,Beauty & Personal Care,11.24.26 Deployment,USD,0,66,700,246,17,5,3,clarity|elevar|klaviyo|yotpo|zendesk,google-gtag|pinterest-tag|tiktok-pixel,58,2026-11-29T10:28:50.404Z
@@ -39,6 +42,7 @@ parksproject.us,Parks Project,Outdoor & Fitness,BFCM 1 | 11-19,USD,1,35.97,450,2
 aloyoga.com,Alo Yoga,Apparel & Fashion,[v3] BFCM Day 1 Prod v2026.10.R20.5_2,JPY,19,96,998,228,126,1,4,attentive,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,83,2026-11-28T03:00:50.035Z
 crossrope.com,Crossrope,Outdoor & Fitness,crossrope/master (Do not unpublish),USD,0,62.45,427,208,164,11,5,attentive|gorgias|hotjar|judgeme|klaviyo|rebuy|recharge|shogun|shopify-inbox|triple-whale|yotpo,applovin-axon|google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,60,2026-11-28T03:00:34.273Z
 drsquatch.com,Dr. Squatch,Beauty & Personal Care,,USD,1,24,10000,204,20,3,1,gorgias|okendo|rebuy,google-gtag,38,2026-11-29T03:00:52.145Z
+hexclad.com,HexClad Cookware,Home & Living,Vaan UAT - 11-10-2026,USD,0.98,111,4999,203,148,4,3,clarity|elevar|klaviyo|postscript,applovin-axon|pinterest-tag|tiktok-pixel,83,2026-11-30T01:37:36.504Z
 liquiddeath.com,Liquid Death,Food & Beverage,liquiddeath/main,CNY,0,35,5200000,202,18,2,4,klaviyo|rebuy,google-gtag|meta-pixel|snap-pixel|tiktok-pixel,73,2026-11-27T23:56:29.886Z
 tumbleliving.com,Tumble,Home & Living,PLP quick links + icons (copy of live) Nov 20 US,USD,0,129,1000,191,0,6,1,clarity|elevar|gorgias|klaviyo|okendo|rebuy,google-gtag,38,2026-11-27T23:56:42.556Z
 peakdesign.com,Peak Design,Tech & Accessories,,USD,0,129.3,574.61,190,186,0,0,,,63,2026-11-27T23:56:46.843Z
@@ -46,15 +50,16 @@ summerfridays.com,Summer Fridays,Beauty & Personal Care,SummerFridays LIVE Theme
 girlfriend.com,Girlfriend Collective,Apparel & Fashion,[PROD] 05.5.26_BFCM 2026,USD,23.4,68,200,163,6,3,2,gorgias|klaviyo|okendo,google-gtag|meta-pixel,58,2026-11-29T10:20:30.378Z
 deathwishcoffee.com,Death Wish Coffee,Food & Beverage,VD Sale+Retainer | deathwish-shopify-20/production,USD,5.71,23.21,149.95,151,52,3,3,gorgias|klaviyo|rebuy,google-gtag|meta-pixel|pinterest-tag,73,2026-11-27T23:56:25.057Z
 nisolo.com,Nisolo,Apparel & Fashion,Hamburger Menu,USD,10,150,368,147,69,5,3,elevar|klaviyo|rebuy|triple-whale|yotpo,google-gtag|meta-pixel|pinterest-tag,68,2026-11-29T10:20:38.155Z
-rhodeskin.com,rhode,Beauty & Personal Care,Vaan RC [Holiday drop],USD,5,24,148,145,0,4,4,klaviyo|okendo|rebuy|triple-whale,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,58,2026-11-27T23:56:15.637Z
+rhodeskin.com,rhode,Beauty & Personal Care,Vaan RC [Holiday drop],USD,5,24,148,145,0,4,4,klaviyo|okendo|rebuy|triple-whale,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,58,2026-11-30T01:38:35.816Z
 peachandlily.com,Peach & Lily,Beauty & Personal Care,[RC] 1.28.0,USD,0,32,343,141,15,6,4,ali-reviews|attentive|clarity|klaviyo|pagefly|yotpo,applovin-axon|google-gtag|meta-pixel|pinterest-tag,70,2026-11-29T10:29:09.534Z
 magicspoon.com,Magic Spoon Cereal,Food & Beverage,magicspoon-shopify/MAIN,USD,0,31.96,75,140,13,6,4,attentive|elevar|klaviyo|okendo|rebuy|recharge,applovin-axon|meta-pixel|pinterest-tag|snap-pixel,50,2026-11-27T23:56:33.583Z
 rumpl.com,Rumpl,Outdoor & Fitness,Rumpl/Campaign-11.25.2026 BFCM,USD,6.71,67.46,224.96,139,131,8,3,attentive|clarity|gorgias|klaviyo|okendo|postscript|rebuy|shogun,google-gtag|pinterest-tag|tiktok-pixel,68,2026-11-28T03:00:33.920Z
 orbitkey.com,Orbitkey,Tech & Accessories,Orbitkey | BFCM 2026,USD,4.5,36.75,142.5,138,135,5,2,clarity|gorgias|klaviyo|okendo|triple-whale,google-gtag|meta-pixel,80,2026-11-28T03:00:36.369Z
 mudwtr.com,MUD\WTR,Health & Wellness,mud-wtr-shopify-theme/shopify,USD,0,50,475,137,9,7,3,attentive|clarity|elevar|klaviyo|okendo|postscript|triple-whale,applovin-axon|google-gtag|pinterest-tag,50,2026-11-29T03:00:46.213Z
+rarebeauty.com,Rare Beauty,Beauty & Personal Care,RareBeauty/SDG: Production 2,USD,0,18.8,100,134,130,4,5,attentive|gorgias|klaviyo|yotpo,google-gtag|meta-pixel|pinterest-tag|snap-pixel|tiktok-pixel,80,2026-11-30T01:38:26.543Z
 naturium.com,Naturium,Beauty & Personal Care,THEME A - GENERAL ACCESS TO BFCM,USD,1,20,200,134,3,3,4,attentive|gorgias|klaviyo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,85,2026-11-29T10:29:04.860Z
-rarebeauty.com,Rare Beauty,Beauty & Personal Care,RareBeauty/SDG: Production 2,USD,0,18.4,100,134,130,4,5,attentive|gorgias|klaviyo|yotpo,google-gtag|meta-pixel|pinterest-tag|snap-pixel|tiktok-pixel,80,2026-11-27T23:56:14.818Z
 fromourplace.com,Our Place,Home & Living,[a339a6a] OP Production,USD,0,79,849,132,119,5,4,attentive|gorgias|klaviyo|rebuy|yotpo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,68,2026-11-27T23:56:34.342Z
+diasporaco.com,Diaspora Spice Co.,Food & Beverage,[Master] Production | Pebble - Wellina,USD,1,22,250,127,26,4,4,clarity|gorgias|klaviyo|stamped,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-30T01:38:15.267Z
 necessaire.com,Nécessaire,Beauty & Personal Care,[NECS-1.64.1] BFCM GWP 11/27,USD,0,42,200,126,0,6,4,attentive|clarity|gorgias|klaviyo|okendo|rebuy,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,58,2026-11-29T03:00:45.055Z
 glossier.com,Glossier,Beauty & Personal Care,11/26 | BFCM GA w/Candle GWP,JPY,0,25,200,119,27,6,3,clarity|elevar|gorgias|klaviyo|triple-whale|yotpo,google-gtag|meta-pixel|pinterest-tag,70,2026-11-29T10:28:34.988Z
 jonesroadbeauty.com,Jones Road,Beauty & Personal Care,JonesRoad/Main,USD,0,30,200,116,9,4,3,aftersell|attentive|klaviyo|rebuy,google-gtag|pinterest-tag|tiktok-pixel,73,2026-11-29T03:00:42.691Z
@@ -67,37 +72,44 @@ supergoop.com,Supergoop!,Beauty & Personal Care,BFCM 2026,USD,0,38,264,97,0,6,1,
 greats.com,GREATS,Apparel & Fashion,[POST SALE] July 14 2026,USD,10,189,225,97,2,6,3,elevar|gorgias|hotjar|klaviyo|rebuy|yotpo,meta-pixel|pinterest-tag|tiktok-pixel,58,2026-11-29T10:20:37.664Z
 bioliteenergy.com,BioLite,Outdoor & Fitness,Holiday & Gift Guide 2026 | Versa CTA | 11-19-2026,USD,0,80.45,3499,92,29,3,3,attentive|klaviyo|rebuy,google-gtag|meta-pixel|tiktok-pixel,73,2026-11-28T03:00:34.174Z
 byoma.com,BYOMA,Beauty & Personal Care,fbl-byoma/usa,USD,0,14.99,58.45,82,14,2,5,shogun|yotpo,google-gtag|meta-pixel|pinterest-tag|snap-pixel|tiktok-pixel,90,2026-11-29T10:29:01.882Z
+blueland.com,Blueland,Beauty & Personal Care,,USD,1,18,136,81,30,1,0,okendo,,50,2026-11-30T01:38:45.101Z
 graza.co,GRAZA,Food & Beverage,baggy – production,USD,5.99,41,288,81,32,5,3,elevar|klaviyo|okendo|postscript|triple-whale,google-gtag|pinterest-tag|tiktok-pixel,70,2026-11-27T23:56:27.392Z
-blueland.com,Blueland,Beauty & Personal Care,,USD,1,18,136,81,30,1,0,okendo,,50,2026-11-27T23:56:18.296Z
 kosas.com,Kosas Cosmetics,Beauty & Personal Care,kosas/live/bfcm-2026,USD,0,27,250,78,22,5,2,attentive|clarity|gorgias|klaviyo|okendo,google-gtag|tiktok-pixel,70,2026-11-29T10:28:42.354Z
 iliabeauty.com,ILIA Beauty,Beauty & Personal Care,[Production] BFCM Weekend: 11.23.26,USD,8,42,250,76,8,5,4,attentive|elevar|gorgias|klaviyo|okendo,applovin-axon|pinterest-tag|snap-pixel|tiktok-pixel,70,2026-11-29T03:00:41.140Z
 cocokind.com,cocokind,Beauty & Personal Care,cocokind-vbt/main,USD,3.75,16.13,250,76,74,4,3,aftersell|clarity|elevar|klaviyo,pinterest-tag|snap-pixel|tiktok-pixel,83,2026-11-29T03:00:31.423Z
-neurogum.com,Neuro,Health & Wellness,[Bear] PROD: Neurogum Sleek,USD,0,30,122.36,73,27,7,3,clarity|klaviyo|loox|okendo|rebuy|skio|triple-whale,applovin-axon|google-gtag|tiktok-pixel,50,2026-11-27T23:56:22.417Z
+neurogum.com,Neuro,Health & Wellness,[Bear] PROD: Neurogum Sleek,USD,0,30,122.36,73,27,7,3,clarity|klaviyo|loox|okendo|rebuy|skio|triple-whale,applovin-axon|google-gtag|tiktok-pixel,50,2026-11-30T01:38:52.074Z
+liquid-iv.com,Liquid I.V.,Health & Wellness,,USD,0,24.99,73.98,72,18,0,0,,,65,2026-11-30T01:38:09.391Z
 saiehello.com,Saie,Beauty & Personal Care,Nov 14 — Form submit,USD,0,35,200,72,26,3,5,attentive|klaviyo|yotpo,applovin-axon|google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-29T10:28:48.889Z
 luminskin.com,Lumin,Beauty & Personal Care,fix-new-banners,USD,0,30,1000000,72,55,4,5,attentive|hotjar|klaviyo|okendo,applovin-axon|google-gtag|pinterest-tag|snap-pixel|tiktok-pixel,80,2026-11-29T03:00:46.708Z
+crownaffair.com,Crown Affair,Beauty & Personal Care,SEED - PDP Embroidery Merge 7/31,USD,0,52,272,71,4,7,5,clarity|gorgias|klaviyo|lucky-orange|okendo|postscript|triple-whale,google-gtag|meta-pixel|pinterest-tag|reddit-pixel|tiktok-pixel,70,2026-11-30T01:37:31.257Z
 tower28beauty.com,Tower 28 Beauty,Beauty & Personal Care,tower28beauty/bfcm-2026,USD,0,22,200,71,5,5,1,elevar|klaviyo|okendo|stamped|triple-whale,pinterest-tag,50,2026-11-29T03:00:46.360Z
+ceremonia.com,Ceremonia,Beauty & Personal Care,RS: release/CERE-v2026.46,USD,0,32,129,70,30,2,4,klaviyo|rebuy,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,83,2026-11-30T01:38:07.229Z
 beardbrand.com,Beardbrand,Beauty & Personal Care,Split v1.0.4.0.2 [frag group selector > all PDPs],USD,10,36,170,69,10,3,3,judgeme|klaviyo|recharge,google-gtag|snap-pixel|tiktok-pixel,62,2026-11-29T03:00:36.054Z
 fablepets.com,Fable,Pets,Fable-Pets/main,USD,0.99,39.99,2999,67,13,3,5,gorgias|klaviyo|okendo,applovin-axon|google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-28T03:00:39.546Z
-moonjuice.com,Moon Juice,Health & Wellness,v1.0.8 - BFCM [Remove B2B Limits],USD,0.98,66,500,63,2,7,2,attentive|clarity|elevar|hotjar|klaviyo|okendo|rebuy,google-gtag|tiktok-pixel,58,2026-11-27T23:56:16.991Z
+daehair.com,dae,Beauty & Personal Care,CYBER WEEK- NOV 2026,USD,0,30,250,65,0,5,4,gorgias|klaviyo|rebuy|triple-whale|yotpo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,58,2026-11-30T01:37:45.291Z
+moonjuice.com,Moon Juice,Health & Wellness,v1.0.8 - BFCM [Remove B2B Limits],USD,0.98,66,500,63,2,7,2,attentive|clarity|elevar|hotjar|klaviyo|okendo|rebuy,google-gtag|tiktok-pixel,58,2026-11-30T01:38:43.033Z
 meritbeauty.com,MERIT Beauty,Beauty & Personal Care,theme-v2/main,USD,0,24,440,61,27,4,4,clarity|klaviyo|triple-whale|yotpo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,80,2026-11-29T10:28:41.687Z
 blenderbottle.com,BlenderBottle,Outdoor & Fitness,Live 2,USD,0.99,19.99,34.99,60,9,3,4,gorgias|judgeme|klaviyo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-28T03:00:34.005Z
 greatjonesgoods.com,Great Jones,Home & Living,November 2026 Cookie Clean Up,USD,8,37.5,1000,58,56,3,4,klaviyo|okendo|rebuy,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,68,2026-11-27T23:56:37.930Z
 otherland.com,Otherland,Home & Living,BLACK FRIDAY 11/27 | DO NOT PUB...,USD,18,20,120,57,0,6,3,attentive|gorgias|klaviyo|rebuy|triple-whale|yotpo,google-gtag|meta-pixel|tiktok-pixel,58,2026-11-27T23:56:42.366Z
 wildone.com,Wild One,Pets,wild-one-dawn/main,USD,0.01,23.75,150,56,38,7,3,clarity|gorgias|klaviyo|okendo|rebuy|skio|triple-whale,google-gtag|meta-pixel|tiktok-pixel,60,2026-11-28T03:00:40.028Z
 saltandstone.com,SALT & STONE,Beauty & Personal Care,SaltStone-PRODUCTION,USD,4,47,150,50,25,7,6,clarity|elevar|klaviyo|lucky-orange|okendo|rebuy|triple-whale,applovin-axon|google-gtag|meta-pixel|pinterest-tag|snap-pixel|tiktok-pixel,68,2026-11-29T10:29:25.944Z
-loopearplugs.com,Loop Earplugs,Health & Wellness,Flagship main,EUR,0,34.95,154.85,48,0,4,4,gorgias|klaviyo|triple-whale|yotpo,google-gtag|meta-pixel|snap-pixel|tiktok-pixel,70,2026-11-27T23:56:15.060Z
+loopearplugs.com,Loop Earplugs,Health & Wellness,Flagship main,EUR,0,34.95,154.85,48,0,4,4,gorgias|klaviyo|triple-whale|yotpo,google-gtag|meta-pixel|snap-pixel|tiktok-pixel,70,2026-11-30T01:38:29.739Z
 corpusnaturals.com,Corpus Naturals,Beauty & Personal Care,[ED] Production | DO NOT DELETE,USD,16,40,88,47,12,4,3,appstle|hotjar|klaviyo|triple-whale,google-gtag|pinterest-tag|tiktok-pixel,77,2026-11-29T10:29:26.708Z
 kachava.com,Ka'Chava,Health & Wellness,,USD,0,74.95,175,46,5,3,0,klaviyo|triple-whale|zendesk,,53,2026-11-27T23:56:29.789Z
 truff.com,TRUFF | Truffle Hot Sauce | Luxury Condiments,Food & Beverage,,USD,0,34.99,240,44,0,1,0,yotpo,,50,2026-11-27T23:56:36.059Z
 drinkolipop.com,OLIPOP,Food & Beverage,Black Friday Sale | OLIPOP,USD,12.79,35.99,100,44,0,6,3,gorgias|klaviyo|rebuy|shogun|skio|triple-whale,google-gtag|meta-pixel|pinterest-tag,65,2026-11-27T23:56:31.863Z
+ritual.com,Ritual,Health & Wellness,11/23- BFCM P2 Launch,USD,21,61.36,141,39,1,2,1,klaviyo|okendo,tiktok-pixel,70,2026-11-30T01:37:18.338Z
+brightland.co,Brightland,Food & Beverage,brightland/bfcm-subs,USD,0.98,40,200,36,0,6,4,gorgias|klaviyo|okendo|rebuy|shopify-inbox|triple-whale,applovin-axon|google-gtag|meta-pixel|pinterest-tag,58,2026-11-30T01:37:48.383Z
 kravebeauty.com,KraveBeauty,Beauty & Personal Care,11/23 BFCM | Holiday Shop 3 BLACK FRIDAY IS HERE,USD,2.7,24.5,120,36,33,7,2,attentive|elevar|gorgias|klaviyo|okendo|skio|triple-whale,google-gtag|tiktok-pixel,72,2026-11-29T10:29:12.633Z
 flybyjing.com,FLY BY JING,Food & Beverage,Copy of Holiday Shop 10.20-BFCM BYOB update,USD,5,24,175,35,24,4,3,gorgias|klaviyo|okendo|rebuy,google-gtag|meta-pixel|pinterest-tag,68,2026-11-27T23:56:24.961Z
-shop.momofuku.com,Momofuku Goods,Food & Beverage,[S31] BYOB Event 11/18,USD,0,12,35,32,4,9,3,attentive|clarity|elevar|hotjar|klaviyo|rebuy|recharge|stamped|triple-whale,applovin-axon|google-gtag|pinterest-tag,30,2026-11-27T23:56:24.832Z
+shop.momofuku.com,Momofuku Goods,Food & Beverage,[S31] BYOB Event 11/18,USD,0,12,35,32,4,9,3,attentive|clarity|elevar|hotjar|klaviyo|rebuy|recharge|stamped|triple-whale,applovin-axon|google-gtag|pinterest-tag,30,2026-11-30T01:38:58.987Z
 dieuxskin.com,Dieux,Beauty & Personal Care,Dieux Theme 2.0,USD,0,40,500,26,3,6,4,attentive|clarity|gorgias|klaviyo|stamped|triple-whale,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-29T10:28:56.730Z
 blendjet.com,BlendJet® Portable Blender,Outdoor & Fitness,,USD,0,9.95,70.95,25,11,0,0,,,75,2026-11-29T10:21:38.684Z
-nuunlife.com,Nuun Hydration,Health & Wellness,[PROD] v9.13.0.1118 (November 18 2026),USD,7.49,23.98,56,18,10,3,4,klaviyo|shogun|yotpo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-27T23:56:19.272Z
+curiebod.com,Curie,Beauty & Personal Care,Curie2.0-Development_Orafox_17-11-2026,USD,0,21,576,24,3,3,3,klaviyo|rebuy|triple-whale,google-gtag|meta-pixel|tiktok-pixel,63,2026-11-30T01:37:16.895Z
+nuunlife.com,Nuun Hydration,Health & Wellness,[PROD] v9.13.0.1118 (November 18 2026),USD,7.49,23.98,56,18,10,3,4,klaviyo|shogun|yotpo,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,70,2026-11-30T01:38:49.514Z
 loftie.com,Loftie,Home & Living,Loftie | Production (main),USD,10.99,50,600,17,2,8,4,clarity|elevar|gorgias|hotjar|klaviyo|okendo|triple-whale|vitals,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,60,2026-11-29T10:21:08.841Z
-magicmind.com,Magic Mind,Health & Wellness,magicmind/main,USD,0,41.5,535.5,16,2,3,2,judgeme|klaviyo|skio,google-gtag|tiktok-pixel,52,2026-11-27T23:56:16.306Z
+magicmind.com,Magic Mind,Health & Wellness,magicmind/main,USD,0,41.5,535.5,16,2,3,2,judgeme|klaviyo|skio,google-gtag|tiktok-pixel,52,2026-11-30T01:38:36.446Z
 tuftandpaw.com,Tuft & Paw,Pets,FM 3.0 Rebuild | 2.1 - Promo bar slider - BFCM,USD,10,42,199,15,0,6,5,gorgias|klaviyo|okendo|rebuy|skio|triple-whale,applovin-axon|google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,40,2026-11-28T03:00:46.648Z
 partakefoods.com,Partake Foods,Food & Beverage,partakefoods-new/main,USD,0,35,210,15,0,2,2,gorgias|klaviyo,google-gtag|pinterest-tag,55,2026-11-27T23:56:32.617Z
 golde.co,Golde,Health & Wellness,Holiday 2026,USD,18,36.5,104,14,5,5,4,attentive|gorgias|klaviyo|rebuy|shogun,google-gtag|meta-pixel|pinterest-tag|tiktok-pixel,63,2026-11-29T03:00:50.870Z
