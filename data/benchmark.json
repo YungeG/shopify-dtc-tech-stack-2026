@@ -1,18 +1,18 @@
 {
   "source": "https://dtclens.com",
-  "generatedAt": "2026-11-30T13:45:31.803Z",
-  "totalBrands": 566,
-  "sourceUpdatedAt": "2026-11-30T08:35:22.839Z",
+  "generatedAt": "2026-12-07T13:32:04.022Z",
+  "totalBrands": 572,
+  "sourceUpdatedAt": "2026-12-04T11:08:36.779Z",
   "categories": [
     {
       "category": "Beauty & Personal Care",
-      "count": 103,
-      "medianPrice": 26
+      "count": 104,
+      "medianPrice": 26.5
     },
     {
       "category": "Apparel & Fashion",
       "count": 86,
-      "medianPrice": 84.25
+      "medianPrice": 79.5
     },
     {
       "category": "Food & Beverage",
@@ -22,27 +22,32 @@
     {
       "category": "Health & Wellness",
       "count": 66,
-      "medianPrice": 43.99
+      "medianPrice": 44.99
     },
     {
       "category": "Outdoor & Fitness",
-      "count": 63,
-      "medianPrice": 62.45
+      "count": 65,
+      "medianPrice": 63.7
     },
     {
       "category": "Home & Living",
       "count": 61,
-      "medianPrice": 67.5
+      "medianPrice": 69
     },
     {
       "category": "Tech & Accessories",
-      "count": 56,
+      "count": 58,
       "medianPrice": 50.6
     },
     {
       "category": "Pets",
       "count": 50,
       "medianPrice": 29.95
+    },
+    {
+      "category": "General DTC",
+      "count": 1,
+      "medianPrice": 19
     }
   ],
   "topThemes": [
@@ -79,112 +84,112 @@
     {
       "themeName": "11/25 Go Live - Black Friday - Turkey 5",
       "count": 2,
-      "sharePct": 0.4
+      "sharePct": 0.3
     },
     {
       "themeName": "Velstar - Production",
       "count": 2,
-      "sharePct": 0.4
+      "sharePct": 0.3
     },
     {
       "themeName": "[ED] Production | DO NOT DELETE",
       "count": 2,
-      "sharePct": 0.4
+      "sharePct": 0.3
     },
     {
       "themeName": "PRODUCTION",
       "count": 2,
-      "sharePct": 0.4
+      "sharePct": 0.3
     },
     {
       "themeName": "Shopify_Platform/child-amer-main",
       "count": 2,
-      "sharePct": 0.4
+      "sharePct": 0.3
     },
     {
       "themeName": "LIVE (DON'T UNPUBLISH)",
       "count": 2,
-      "sharePct": 0.4
+      "sharePct": 0.3
     }
   ],
   "topApps": [
     {
       "id": "klaviyo",
       "name": "Klaviyo",
-      "count": 492,
+      "count": 497,
       "sharePct": 86.9
     },
     {
       "id": "triple-whale",
       "name": "Triple Whale",
-      "count": 268,
-      "sharePct": 47.3
+      "count": 270,
+      "sharePct": 47.2
     },
     {
       "id": "clarity",
       "name": "Microsoft Clarity",
-      "count": 224,
-      "sharePct": 39.6
+      "count": 227,
+      "sharePct": 39.7
     },
     {
       "id": "gorgias",
       "name": "Gorgias Helpdesk",
-      "count": 194,
+      "count": 196,
       "sharePct": 34.3
     },
     {
       "id": "attentive",
       "name": "Attentive SMS",
-      "count": 188,
-      "sharePct": 33.2
+      "count": 189,
+      "sharePct": 33
     },
     {
       "id": "rebuy",
       "name": "Rebuy Personalization",
-      "count": 182,
-      "sharePct": 32.2
+      "count": 183,
+      "sharePct": 32
     },
     {
       "id": "okendo",
       "name": "Okendo",
       "count": 164,
-      "sharePct": 29
+      "sharePct": 28.7
     },
     {
       "id": "elevar",
       "name": "Elevar Tracking",
-      "count": 138,
-      "sharePct": 24.4
+      "count": 137,
+      "sharePct": 24
     },
     {
       "id": "yotpo",
       "name": "Yotpo",
-      "count": 129,
-      "sharePct": 22.8
+      "count": 131,
+      "sharePct": 22.9
     },
     {
       "id": "judgeme",
       "name": "Judge.me Reviews",
       "count": 65,
-      "sharePct": 11.5
+      "sharePct": 11.4
     },
     {
       "id": "hotjar",
       "name": "Hotjar",
       "count": 58,
-      "sharePct": 10.2
+      "sharePct": 10.1
     },
     {
       "id": "shogun",
       "name": "Shogun Page Builder",
       "count": 44,
-      "sharePct": 7.8
+      "sharePct": 7.7
     },
     {
       "id": "postscript",
       "name": "Postscript SMS",
       "count": 40,
-      "sharePct": 7.1
+      "sharePct": 7
     },
     {
       "id": "stamped",
@@ -203,49 +208,49 @@
     {
       "id": "google-gtag",
       "name": "Google Ads / GA4 Tag",
-      "count": 487,
+      "count": 492,
       "sharePct": 86
     },
     {
       "id": "meta-pixel",
       "name": "Meta (Facebook) Pixel",
-      "count": 373,
-      "sharePct": 65.9
+      "count": 378,
+      "sharePct": 66.1
     },
     {
       "id": "pinterest-tag",
       "name": "Pinterest Tag",
-      "count": 337,
-      "sharePct": 59.5
+      "count": 340,
+      "sharePct": 59.4
     },
     {
       "id": "tiktok-pixel",
       "name": "TikTok Pixel",
-      "count": 312,
-      "sharePct": 55.1
+      "count": 313,
+      "sharePct": 54.7
     },
     {
       "id": "snap-pixel",
       "name": "Snapchat Pixel",
-      "count": 98,
+      "count": 99,
       "sharePct": 17.3
     },
     {
       "id": "applovin-axon",
       "name": "AppLovin Axon Pixel",
-      "count": 75,
+      "count": 76,
       "sharePct": 13.3
     },
     {
       "id": "reddit-pixel",
       "name": "Reddit Pixel",
       "count": 27,
-      "sharePct": 4.8
+      "sharePct": 4.7
     }
   ],
   "adpulseDiscoverSummary": {
-    "boardsCount": 9,
-    "adsCount": 266,
-    "brandsCount": 95
+    "boardsCount": 0,
+    "adsCount": 0,
+    "brandsCount": 0
   }
 }
