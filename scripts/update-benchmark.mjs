@@ -11,7 +11,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const BENCHMARK_URL = "https://dtclens.com/api/v1/public/benchmark.json";
-const BRANDS_URL = "https://dtclens.com/api/v1/public/brand-summary?limit=200";
+const BRANDS_URL = "https://dtclens.com/api/v1/public/brand-summary?limit=600";
 const DISCOVER_URL = "https://adpulse.dtclens.com/api/public/discover.json";
 
 async function fetchJson(url, optional = false) {
@@ -146,7 +146,7 @@ async function main() {
     .slice(0, 25)
     .map(
       (b) =>
-        `| [${mdCell(b.storeDomain)}](https://dtclens.com/brand/${encodeURIComponent(b.storeDomain)}) | ${mdCell(b.category)} | ${mdCell(b.themeName || "Custom")} | $${Number(b.priceMedian ?? 0).toFixed(2)} | ${(b.appIds || []).length} apps · ${(b.pixelIds || []).length} pixels |`,
+        `| [${mdCell(b.storeDomain)}](https://dtclens.com/brands/${encodeURIComponent(b.storeDomain)}) | ${mdCell(b.category)} | ${mdCell(b.themeName || "Custom")} | $${Number(b.priceMedian ?? 0).toFixed(2)} | ${(b.appIds || []).length} apps · ${(b.pixelIds || []).length} pixels |`,
     )
     .join("\n");
 
