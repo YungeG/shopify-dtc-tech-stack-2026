@@ -1,8 +1,8 @@
-# Shopify DTC Tech Stack Benchmark 2026 (572 Verified Brands)
+# Shopify DTC Tech Stack Benchmark 2026 (584 Verified Brands)
 
 Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, installed Shopify apps, paid acquisition pixels, theme architecture, and pricing tiers — powered by live storefront inspections from **[ShopLens](https://dtclens.com/stats/shopify-dtc-benchmark)**.
 
-> Last refreshed: `2026-12-09T23:14:10.284Z` · Verified Shopify stores indexed: **572** · Curated Meta Ad Creatives: **0**
+> Last refreshed: `2026-12-14T19:22:50.544Z` · Verified Shopify stores indexed: **584** · Curated Meta Ad Creatives: **0**
 
 ---
 
@@ -18,12 +18,12 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 | Category | Indexed Brands | Median Price |
 | :--- | :---: | :---: |
 | Beauty & Personal Care | 104 | $26.50 |
-| Apparel & Fashion | 86 | $79.50 |
-| Food & Beverage | 81 | $28.00 |
-| Health & Wellness | 66 | $44.99 |
+| Apparel & Fashion | 87 | $79.00 |
+| Food & Beverage | 84 | $29.00 |
+| Health & Wellness | 67 | $43.99 |
+| Home & Living | 65 | $65.50 |
 | Outdoor & Fitness | 65 | $63.70 |
-| Home & Living | 61 | $69.00 |
-| Tech & Accessories | 58 | $50.60 |
+| Tech & Accessories | 61 | $51.50 |
 | Pets | 50 | $29.95 |
 | General DTC | 1 | $19.00 |
 
@@ -33,21 +33,21 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 
 | App | Stores | Adoption Rate |
 | :--- | :---: | :---: |
-| Klaviyo (`klaviyo`) | 497 | 86.9% |
-| Triple Whale (`triple-whale`) | 270 | 47.2% |
-| Microsoft Clarity (`clarity`) | 227 | 39.7% |
-| Gorgias Helpdesk (`gorgias`) | 196 | 34.3% |
-| Attentive SMS (`attentive`) | 189 | 33% |
-| Rebuy Personalization (`rebuy`) | 183 | 32% |
-| Okendo (`okendo`) | 164 | 28.7% |
-| Elevar Tracking (`elevar`) | 137 | 24% |
-| Yotpo (`yotpo`) | 131 | 22.9% |
-| Judge.me Reviews (`judgeme`) | 65 | 11.4% |
-| Hotjar (`hotjar`) | 58 | 10.1% |
-| Shogun Page Builder (`shogun`) | 44 | 7.7% |
-| Postscript SMS (`postscript`) | 40 | 7% |
-| Stamped.io (`stamped`) | 33 | 5.8% |
-| Mailchimp (`mailchimp`) | 24 | 4.2% |
+| Klaviyo (`klaviyo`) | 505 | 86.5% |
+| Triple Whale (`triple-whale`) | 275 | 47.1% |
+| Microsoft Clarity (`clarity`) | 232 | 39.7% |
+| Gorgias Helpdesk (`gorgias`) | 200 | 34.2% |
+| Attentive SMS (`attentive`) | 194 | 33.2% |
+| Rebuy Personalization (`rebuy`) | 187 | 32% |
+| Okendo (`okendo`) | 168 | 28.8% |
+| Elevar Tracking (`elevar`) | 138 | 23.6% |
+| Yotpo (`yotpo`) | 132 | 22.6% |
+| Judge.me Reviews (`judgeme`) | 67 | 11.5% |
+| Hotjar (`hotjar`) | 59 | 10.1% |
+| Shogun Page Builder (`shogun`) | 44 | 7.5% |
+| Postscript SMS (`postscript`) | 40 | 6.8% |
+| Stamped.io (`stamped`) | 33 | 5.7% |
+| Mailchimp (`mailchimp`) | 26 | 4.5% |
 
 ---
 
@@ -55,13 +55,13 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 
 | Pixel | Stores | Adoption Rate |
 | :--- | :---: | :---: |
-| Google Ads / GA4 Tag (`google-gtag`) | 492 | 86% |
-| Meta (Facebook) Pixel (`meta-pixel`) | 378 | 66.1% |
-| Pinterest Tag (`pinterest-tag`) | 340 | 59.4% |
-| TikTok Pixel (`tiktok-pixel`) | 313 | 54.7% |
-| Snapchat Pixel (`snap-pixel`) | 99 | 17.3% |
-| AppLovin Axon Pixel (`applovin-axon`) | 76 | 13.3% |
-| Reddit Pixel (`reddit-pixel`) | 27 | 4.7% |
+| Google Ads / GA4 Tag (`google-gtag`) | 502 | 86% |
+| Meta (Facebook) Pixel (`meta-pixel`) | 385 | 65.9% |
+| Pinterest Tag (`pinterest-tag`) | 344 | 58.9% |
+| TikTok Pixel (`tiktok-pixel`) | 317 | 54.3% |
+| Snapchat Pixel (`snap-pixel`) | 102 | 17.5% |
+| AppLovin Axon Pixel (`applovin-axon`) | 76 | 13% |
+| Reddit Pixel (`reddit-pixel`) | 27 | 4.6% |
 
 ---
 
@@ -69,6 +69,12 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 
 | Domain | Category | Theme | Median Price | Detected Stack |
 | :--- | :--- | :--- | :---: | :--- |
+| [goodamerican.com](https://dtclens.com/brands/goodamerican.com) | Apparel & Fashion | liquid/main | $158.00 | 4 apps · 3 pixels |
+| [birddogs.com](https://dtclens.com/brands/birddogs.com) | Apparel & Fashion | Custom | $78.00 | 1 apps · 0 pixels |
+| [marinelayer.com](https://dtclens.com/brands/marinelayer.com) | Apparel & Fashion | December 2026 - Category Sale | $118.00 | 5 apps · 2 pixels |
+| [outdoorvoices.com](https://dtclens.com/brands/outdoorvoices.com) | Apparel & Fashion | Gift Guide November_Kindred | $39.99 | 4 apps · 3 pixels |
+| [freshcleantees.com](https://dtclens.com/brands/freshcleantees.com) | Apparel & Fashion | [12/10] REF Release-5.4 | $29.00 | 7 apps · 4 pixels |
+| [trypura.com](https://dtclens.com/brands/trypura.com) | Home & Living | Custom | $18.99 | 1 apps · 0 pixels |
 | [misen.com](https://dtclens.com/brands/misen.com) | Home & Living | Misen v1.6.5 - Holiday Homepage Hero | $124.00 | 6 apps · 2 pixels |
 | [lisaeldridge.com](https://dtclens.com/brands/lisaeldridge.com) | Beauty & Personal Care | Lisa Eldridge v4.0.22 - BAO Rouge Experience | $36.00 | 5 apps · 2 pixels |
 | [allbirds.com](https://dtclens.com/brands/allbirds.com) | Apparel & Fashion | [DNAM Theme July 2026] | $85.00 | 5 apps · 2 pixels |
@@ -88,12 +94,6 @@ Open, weekly-refreshed empirical benchmark of Shopify DTC brand tech stacks, ins
 | [bando.com](https://dtclens.com/brands/bando.com) | Home & Living | cyber monday update | $32.00 | 3 apps · 4 pixels |
 | [homesick.com](https://dtclens.com/brands/homesick.com) | Home & Living | Sleek | $20.96 | 2 apps · 2 pixels |
 | [ornotbike.com](https://dtclens.com/brands/ornotbike.com) | Outdoor & Fitness | LIVE-BlackFridaySale-MidweightTrail | $113.00 | 2 apps · 3 pixels |
-| [bandolierstyle.com](https://dtclens.com/brands/bandolierstyle.com) | Tech & Accessories | bandolier/main | $75.60 | 4 apps · 5 pixels |
-| [blackriflecoffee.com](https://dtclens.com/brands/blackriflecoffee.com) | Food & Beverage | Cyber Week Go-Live \| 20261130 \| CQ | $32.80 | 3 apps · 2 pixels |
-| [100percent.com](https://dtclens.com/brands/100percent.com) | Outdoor & Fitness | Production | $59.96 | 6 apps · 4 pixels |
-| [voluspa.com](https://dtclens.com/brands/voluspa.com) | Home & Living | Voluspa-2.0/Main | $28.00 | 9 apps · 4 pixels |
-| [freeflyapparel.com](https://dtclens.com/brands/freeflyapparel.com) | Apparel & Fashion | Main Branch: Production | $38.00 | 7 apps · 4 pixels |
-| [ashlandleather.com](https://dtclens.com/brands/ashlandleather.com) | Tech & Accessories | STAGING CM26 hero 2026-11-26 | $295.00 | 4 apps · 3 pixels |
 
 ---
 

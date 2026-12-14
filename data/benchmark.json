@@ -1,8 +1,8 @@
 {
   "source": "https://dtclens.com",
-  "generatedAt": "2026-12-09T23:14:10.284Z",
-  "totalBrands": 572,
-  "sourceUpdatedAt": "2026-12-04T11:08:36.779Z",
+  "generatedAt": "2026-12-14T19:22:50.544Z",
+  "totalBrands": 584,
+  "sourceUpdatedAt": "2026-12-11T03:02:02.085Z",
   "categories": [
     {
       "category": "Beauty & Personal Care",
@@ -11,18 +11,23 @@
     },
     {
       "category": "Apparel & Fashion",
-      "count": 86,
-      "medianPrice": 79.5
+      "count": 87,
+      "medianPrice": 79
     },
     {
       "category": "Food & Beverage",
-      "count": 81,
-      "medianPrice": 28
+      "count": 84,
+      "medianPrice": 29
     },
     {
       "category": "Health & Wellness",
-      "count": 66,
-      "medianPrice": 44.99
+      "count": 67,
+      "medianPrice": 43.99
+    },
+    {
+      "category": "Home & Living",
+      "count": 65,
+      "medianPrice": 65.5
     },
     {
       "category": "Outdoor & Fitness",
@@ -30,14 +35,9 @@
       "medianPrice": 63.7
     },
     {
-      "category": "Home & Living",
-      "count": 61,
-      "medianPrice": 69
-    },
-    {
       "category": "Tech & Accessories",
-      "count": 58,
-      "medianPrice": 50.6
+      "count": 61,
+      "medianPrice": 51.5
     },
     {
       "category": "Pets",
@@ -53,8 +53,8 @@
   "topThemes": [
     {
       "themeName": "Custom / Headless",
-      "count": 21,
-      "sharePct": 3.7
+      "count": 22,
+      "sharePct": 3.8
     },
     {
       "themeName": "BFCM 2026",
@@ -72,11 +72,6 @@
       "sharePct": 0.7
     },
     {
-      "themeName": "Black Friday 2026",
-      "count": 3,
-      "sharePct": 0.5
-    },
-    {
       "themeName": "🚀 PRODUCTION",
       "count": 3,
       "sharePct": 0.5
@@ -88,6 +83,11 @@
     },
     {
       "themeName": "Velstar - Production",
+      "count": 2,
+      "sharePct": 0.3
+    },
+    {
+      "themeName": "Black Friday 2026",
       "count": 2,
       "sharePct": 0.3
     },
@@ -116,136 +116,136 @@
     {
       "id": "klaviyo",
       "name": "Klaviyo",
-      "count": 497,
-      "sharePct": 86.9
+      "count": 505,
+      "sharePct": 86.5
     },
     {
       "id": "triple-whale",
       "name": "Triple Whale",
-      "count": 270,
-      "sharePct": 47.2
+      "count": 275,
+      "sharePct": 47.1
     },
     {
       "id": "clarity",
       "name": "Microsoft Clarity",
-      "count": 227,
+      "count": 232,
       "sharePct": 39.7
     },
     {
       "id": "gorgias",
       "name": "Gorgias Helpdesk",
-      "count": 196,
-      "sharePct": 34.3
+      "count": 200,
+      "sharePct": 34.2
     },
     {
       "id": "attentive",
       "name": "Attentive SMS",
-      "count": 189,
-      "sharePct": 33
+      "count": 194,
+      "sharePct": 33.2
     },
     {
       "id": "rebuy",
       "name": "Rebuy Personalization",
-      "count": 183,
+      "count": 187,
       "sharePct": 32
     },
     {
       "id": "okendo",
       "name": "Okendo",
-      "count": 164,
-      "sharePct": 28.7
+      "count": 168,
+      "sharePct": 28.8
     },
     {
       "id": "elevar",
       "name": "Elevar Tracking",
-      "count": 137,
-      "sharePct": 24
+      "count": 138,
+      "sharePct": 23.6
     },
     {
       "id": "yotpo",
       "name": "Yotpo",
-      "count": 131,
-      "sharePct": 22.9
+      "count": 132,
+      "sharePct": 22.6
     },
     {
       "id": "judgeme",
       "name": "Judge.me Reviews",
-      "count": 65,
-      "sharePct": 11.4
+      "count": 67,
+      "sharePct": 11.5
     },
     {
       "id": "hotjar",
       "name": "Hotjar",
-      "count": 58,
+      "count": 59,
       "sharePct": 10.1
     },
     {
       "id": "shogun",
       "name": "Shogun Page Builder",
       "count": 44,
-      "sharePct": 7.7
+      "sharePct": 7.5
     },
     {
       "id": "postscript",
       "name": "Postscript SMS",
       "count": 40,
-      "sharePct": 7
+      "sharePct": 6.8
     },
     {
       "id": "stamped",
       "name": "Stamped.io",
       "count": 33,
-      "sharePct": 5.8
+      "sharePct": 5.7
     },
     {
       "id": "mailchimp",
       "name": "Mailchimp",
-      "count": 24,
-      "sharePct": 4.2
+      "count": 26,
+      "sharePct": 4.5
     }
   ],
   "topPixels": [
     {
       "id": "google-gtag",
       "name": "Google Ads / GA4 Tag",
-      "count": 492,
+      "count": 502,
       "sharePct": 86
     },
     {
       "id": "meta-pixel",
       "name": "Meta (Facebook) Pixel",
-      "count": 378,
-      "sharePct": 66.1
+      "count": 385,
+      "sharePct": 65.9
     },
     {
       "id": "pinterest-tag",
       "name": "Pinterest Tag",
-      "count": 340,
-      "sharePct": 59.4
+      "count": 344,
+      "sharePct": 58.9
     },
     {
       "id": "tiktok-pixel",
       "name": "TikTok Pixel",
-      "count": 313,
-      "sharePct": 54.7
+      "count": 317,
+      "sharePct": 54.3
     },
     {
       "id": "snap-pixel",
       "name": "Snapchat Pixel",
-      "count": 99,
-      "sharePct": 17.3
+      "count": 102,
+      "sharePct": 17.5
     },
     {
       "id": "applovin-axon",
       "name": "AppLovin Axon Pixel",
       "count": 76,
-      "sharePct": 13.3
+      "sharePct": 13
     },
     {
       "id": "reddit-pixel",
       "name": "Reddit Pixel",
       "count": 27,
-      "sharePct": 4.7
+      "sharePct": 4.6
     }
   ],
   "adpulseDiscoverSummary": {
