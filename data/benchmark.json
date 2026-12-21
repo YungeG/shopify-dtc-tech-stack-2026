@@ -1,18 +1,18 @@
 {
   "source": "https://dtclens.com",
-  "generatedAt": "2026-12-14T19:22:50.544Z",
-  "totalBrands": 584,
-  "sourceUpdatedAt": "2026-12-11T03:02:02.085Z",
+  "generatedAt": "2026-12-21T10:39:46.115Z",
+  "totalBrands": 588,
+  "sourceUpdatedAt": "2026-12-21T03:02:43.884Z",
   "categories": [
     {
       "category": "Beauty & Personal Care",
       "count": 104,
-      "medianPrice": 26.5
+      "medianPrice": 27
     },
     {
       "category": "Apparel & Fashion",
       "count": 87,
-      "medianPrice": 79
+      "medianPrice": 81.25
     },
     {
       "category": "Food & Beverage",
@@ -25,24 +25,24 @@
       "medianPrice": 43.99
     },
     {
+      "category": "Outdoor & Fitness",
+      "count": 66,
+      "medianPrice": 65.58
+    },
+    {
       "category": "Home & Living",
       "count": 65,
       "medianPrice": 65.5
     },
     {
-      "category": "Outdoor & Fitness",
-      "count": 65,
-      "medianPrice": 63.7
-    },
-    {
       "category": "Tech & Accessories",
-      "count": 61,
-      "medianPrice": 51.5
+      "count": 64,
+      "medianPrice": 53.25
     },
     {
       "category": "Pets",
       "count": 50,
-      "medianPrice": 29.95
+      "medianPrice": 29
     },
     {
       "category": "General DTC",
@@ -54,12 +54,7 @@
     {
       "themeName": "Custom / Headless",
       "count": 22,
-      "sharePct": 3.8
-    },
-    {
-      "themeName": "BFCM 2026",
-      "count": 5,
-      "sharePct": 0.9
+      "sharePct": 3.7
     },
     {
       "themeName": "Production",
@@ -68,6 +63,11 @@
     },
     {
       "themeName": "shopify/main",
+      "count": 4,
+      "sharePct": 0.7
+    },
+    {
+      "themeName": "BFCM 2026",
       "count": 4,
       "sharePct": 0.7
     },
@@ -116,74 +116,74 @@
     {
       "id": "klaviyo",
       "name": "Klaviyo",
-      "count": 505,
-      "sharePct": 86.5
+      "count": 507,
+      "sharePct": 86.2
     },
     {
       "id": "triple-whale",
       "name": "Triple Whale",
       "count": 275,
-      "sharePct": 47.1
+      "sharePct": 46.8
     },
     {
       "id": "clarity",
       "name": "Microsoft Clarity",
-      "count": 232,
-      "sharePct": 39.7
+      "count": 233,
+      "sharePct": 39.6
     },
     {
       "id": "gorgias",
       "name": "Gorgias Helpdesk",
       "count": 200,
-      "sharePct": 34.2
+      "sharePct": 34
     },
     {
       "id": "attentive",
       "name": "Attentive SMS",
-      "count": 194,
-      "sharePct": 33.2
+      "count": 193,
+      "sharePct": 32.8
     },
     {
       "id": "rebuy",
       "name": "Rebuy Personalization",
       "count": 187,
-      "sharePct": 32
+      "sharePct": 31.8
     },
     {
       "id": "okendo",
       "name": "Okendo",
       "count": 168,
-      "sharePct": 28.8
+      "sharePct": 28.6
     },
     {
       "id": "elevar",
       "name": "Elevar Tracking",
-      "count": 138,
-      "sharePct": 23.6
+      "count": 141,
+      "sharePct": 24
     },
     {
       "id": "yotpo",
       "name": "Yotpo",
-      "count": 132,
-      "sharePct": 22.6
+      "count": 136,
+      "sharePct": 23.1
     },
     {
       "id": "judgeme",
       "name": "Judge.me Reviews",
-      "count": 67,
-      "sharePct": 11.5
+      "count": 68,
+      "sharePct": 11.6
     },
     {
       "id": "hotjar",
       "name": "Hotjar",
       "count": 59,
-      "sharePct": 10.1
+      "sharePct": 10
     },
     {
       "id": "shogun",
       "name": "Shogun Page Builder",
-      "count": 44,
-      "sharePct": 7.5
+      "count": 46,
+      "sharePct": 7.8
     },
     {
       "id": "postscript",
@@ -195,57 +195,57 @@
       "id": "stamped",
       "name": "Stamped.io",
       "count": 33,
-      "sharePct": 5.7
+      "sharePct": 5.6
     },
     {
       "id": "mailchimp",
       "name": "Mailchimp",
       "count": 26,
-      "sharePct": 4.5
+      "sharePct": 4.4
     }
   ],
   "topPixels": [
     {
       "id": "google-gtag",
       "name": "Google Ads / GA4 Tag",
-      "count": 502,
-      "sharePct": 86
+      "count": 507,
+      "sharePct": 86.2
     },
     {
       "id": "meta-pixel",
       "name": "Meta (Facebook) Pixel",
-      "count": 385,
-      "sharePct": 65.9
+      "count": 387,
+      "sharePct": 65.8
     },
     {
       "id": "pinterest-tag",
       "name": "Pinterest Tag",
-      "count": 344,
-      "sharePct": 58.9
+      "count": 348,
+      "sharePct": 59.2
     },
     {
       "id": "tiktok-pixel",
       "name": "TikTok Pixel",
-      "count": 317,
-      "sharePct": 54.3
+      "count": 314,
+      "sharePct": 53.4
     },
     {
       "id": "snap-pixel",
       "name": "Snapchat Pixel",
       "count": 102,
-      "sharePct": 17.5
+      "sharePct": 17.3
     },
     {
       "id": "applovin-axon",
       "name": "AppLovin Axon Pixel",
-      "count": 76,
-      "sharePct": 13
+      "count": 79,
+      "sharePct": 13.4
     },
     {
       "id": "reddit-pixel",
       "name": "Reddit Pixel",
-      "count": 27,
-      "sharePct": 4.6
+      "count": 28,
+      "sharePct": 4.8
     }
   ],
   "adpulseDiscoverSummary": {
